@@ -28,7 +28,7 @@
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/VIPER-AI">VIPER-AI</a></td>
   <td><img alt="Stars" src="https://img.shields.io/github/stars/robertbackhaus-a11y/VIPER-AI?style=flat-square&labelColor=black"/></td>
-  <td>Local-first investment decision-support platform: portfolio analytics, research, market intelligence and LLM reasoning via MCP.<br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></td>
+  <td>Local-first investment decision-support platform: portfolio analytics, research, market intelligence.<br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></td>
 </tr>
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/REAPER-AI">REAPER-AI</a></td>
