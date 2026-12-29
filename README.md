@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Repos-GitHub-181717?style=flat-square&logo=github">
   </a>
   <a href="https://www.okami.de">
-    <img src="https://img.shields.io/badge/Website-YOUR--DOMAIN-red?style=flat-square">
+    <img src="https://img.shields.io/badge/Website-OKAMI.DE-red?style=flat-square">
   </a>
   <a href="https://www.linkedin.com/in/robert-backhaus-62475745/">
     <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin">
