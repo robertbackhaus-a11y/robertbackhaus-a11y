@@ -3,6 +3,14 @@
 </p>
 
 <p align="center">
+  <strong>Senior Solution Architect · Infrastructure · Local AI & Autonomous Systems</strong>
+</p>
+
+<p align="center">
+  Building practical, local-first software at the intersection of infrastructure architecture, AI agents, observability and automation.
+</p>
+
+<p align="center">
   <a href="https://github.com/robertbackhaus-a11y?tab=repositories">
     <img src="https://img.shields.io/badge/Repos-GitHub-181717?style=flat-square&logo=github">
   </a>
@@ -17,9 +25,30 @@
   </a>
 </p>
 
-* 🛠️ Python · C# · PowerShell
+## About
 
-### 🖥️ Projects
+I work in infrastructure and solution architecture, with a focus on turning complex technical systems into reliable, maintainable solutions. My open-source projects explore how local AI can move beyond chat interfaces into useful tools for engineering, research and day-to-day operations.
+
+My approach: **local-first where practical, transparent execution, measurable results and minimal unnecessary complexity.**
+
+### Current focus
+
+- **Autonomous software engineering:** context-aware coding agents, persistent project state, recovery and tool orchestration.
+- **Local AI infrastructure:** reproducible Windows deployments, Ollama-based inference, MCP, RAG and model tooling.
+- **Telemetry and operations:** GPU/VRAM observability, inference performance, energy measurement and Windows hardware control.
+- **Decision-support systems:** deterministic analytics combined with LLM-assisted research, without handing critical decisions to an opaque model.
+
+### Technology
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-444444?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square)
+
+## Selected Projects
 
 <div align="center">
 <table style="table-layout:fixed;width:100%">
@@ -28,12 +57,12 @@
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/VIPER-AI">VIPER-AI</a></td>
   <td><img alt="Stars" src="https://img.shields.io/github/stars/robertbackhaus-a11y/VIPER-AI?style=flat-square&labelColor=black"/></td>
-  <td>Local-first investment decision-support platform: portfolio analytics, research, market intelligence.<br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></td>
+  <td>Local-first investment decision support: deterministic portfolio analytics, risk assessment, investment research, market intelligence and LLM-assisted reasoning through MCP.<br><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></td>
 </tr>
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/REAPER-AI">REAPER-AI</a></td>
   <td><img alt="Stars" src="https://img.shields.io/github/stars/robertbackhaus-a11y/REAPER-AI?style=flat-square&labelColor=black"/></td>
-  <td>Lightweight, local-first autonomous coding agent with persistent project memory, checkpoint recovery and MCP integration for long-running development tasks.</td>
+  <td>Autonomous software engineering agent for long-running development tasks: context-aware execution, persistent project state, checkpoints and native MCP tool integration.</td>
 </tr>
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/KI-Stack">KI-Stack</a></td>
@@ -48,7 +77,7 @@
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/LLM-Pilot">LLM-Pilot</a></td>
   <td><img alt="Stars" src="https://img.shields.io/github/stars/robertbackhaus-a11y/LLM-Pilot?style=flat-square&labelColor=black"/></td>
-  <td>Windows tray app for Ollama: real-time monitoring, GPU and VRAM telemetry, model management and energy consumption.<br><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"></td>
+  <td>Native Windows tray monitoring for Ollama: GPU/VRAM telemetry, inference analytics, client connections, model management and GPU energy consumption.<br><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"></td>
 </tr>
 <tr>
   <td><a href="https://github.com/robertbackhaus-a11y/Fan-Pilot">Fan-Pilot</a></td>
@@ -57,6 +86,17 @@
 </tr>
 </table>
 </div>
+
+### More experiments
+
+- [LaserGun](https://github.com/robertbackhaus-a11y/LaserGun) — a personal Python-based dry-fire laser training project.
+
+### Further reading
+
+I write about the engineering decisions, experiments and practical lessons behind these systems at **[OKAMI.DE](https://www.okami.de)**.
+
+- [REAPER-AI: From a local chat interface to an autonomous coding agent](https://www.okami.de/projekte/reaper-ai-from-a-local-chat-interface-to-an-autonomous-coding-agent/)
+- [Local AI stack: language models, images, video and RAG on one system](https://www.okami.de/projekte/lokaler-ki-stack-sprachmodelle-bilder-videos-und-rag-auf-einem-system/)
 
 <details>
 <summary>📈 Stats</summary>
